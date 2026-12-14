@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A public index of editorial and teaching workflows with a private archive."><meta name="robots" content="noindex,nofollow">
+<title>JML Skills Hub</title><style>:root{--ink:#1a0030;--purple:#3b0764;--lime:#b8e000;--surface:#fff;--sub:#554d5c;--line:#ddd4e2;--soft:#f7f3fa}*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:1rem/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:1140px;width:calc(100% - 4rem);margin:auto}
+.mast{border-bottom:1px solid var(--line)}
+.mast-inner{min-height:5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.wordmark{font-weight:760;display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink);font-size:1.2rem}
+.wordmark span{font-weight:850;color:var(--lime);background:var(--ink);border-radius:.65rem;padding:.28rem .55rem}
+.private{font-size:.88rem;border:1px solid #cfc2da;padding:.25rem .8rem;border-radius:2rem;font-weight:680}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin:2rem 0 3.3rem;padding:clamp(1.55rem,5.4vw,4rem);border-radius:1.5rem;background:linear-gradient(116deg,#1a0030 25%,#3b0764 100%);color:#fff}
+.hero::after{content:"";position:absolute;z-index:-1;width:36rem;height:36rem;inset:-14rem -12rem auto auto;border:1px solid #b8e05e65;border-radius:100%;box-shadow:0 0 0 28px #b8e05e12,0 0 0 56px #b8e05e12,0 0 0 84px #b8e05e12}
+.eyebrow{font-size:.875rem;letter-spacing:.125em;font-weight:760;color:var(--purple);margin:0 0 .5rem}.hero .eyebrow{color:#d5f164}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.07;letter-spacing:-.035em;margin:.3rem 0 .75rem}
+h1{font-size:clamp(2.4rem,7vw,5.25rem);text-wrap:balance}h2{font-size:clamp(1.8rem,5.2vw,2.65rem)}
+.intro{max-width:54ch;font-size:1.12rem;color:#f5eafa;margin:.8rem 0 1.7rem}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1rem;font-size:.9rem}
+.download{font-weight:760;color:#1a0030;background:var(--lime);text-decoration:none;border-radius:.56rem;padding:.74rem 1.12rem;min-height:44px}
+.download:hover{background:#d0f228}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:1.2rem}
+.search{display:grid;gap:.22rem;font-size:.875rem;font-weight:680;min-width:min(100%,19rem)}
+.search input{font:inherit;font-size:1rem;padding:.6rem .75rem;border-radius:.5rem;border:1px solid #b4a4bc;color:var(--ink);background:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:.52rem;margin-top:1.35rem}
+.filter{font:inherit;font-size:.9rem;padding:.43rem .8rem;border:1px solid #cfc1d7;border-radius:2rem;color:var(--ink);background:#fff;cursor:pointer;min-height:44px}
+.filter[aria-pressed=true]{background:var(--purple);color:#fff;border-color:var(--purple)}
+.count{color:var(--sub);font-size:.9rem;margin:1rem 0 .65rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{background:var(--soft);border:1px solid var(--line);border-radius:.85rem;padding:1.45rem}
+.tag{font-size:.875rem;color:var(--purple);letter-spacing:.05em;font-weight:800;margin:0 0 .4rem}
+h3{font-size:1.32rem;margin:0;color:var(--ink);line-height:1.25}
+article p:not(.tag){margin:.7rem 0 0}
+.card-example{font-size:.94rem;color:var(--sub);border-top:1px solid var(--line);padding-top:.7rem}
+.opening{margin:3rem 0 3.3rem;padding:1.5rem 1.75rem;border-left:5px solid var(--lime);background:var(--soft);border-radius:0 .85rem .85rem 0}
+.opening h2{font-size:1.65rem}
+.opening p{margin:.65rem 0 0}
+footer{border-top:1px solid var(--line);padding:1.4rem 0;font-size:.9rem;color:var(--sub)}
+footer div{display:flex;justify-content:space-between;gap:.7rem}
+:focus-visible{outline:3px solid #a332d7;outline-offset:3px}.hero :focus-visible{outline-color:#fff}
+@media(max-width:670px){.wrap{width:calc(100% - 1.8rem)}.hero{margin-top:1rem;margin-bottom:2.2rem}.section-head{display:grid}.cards{grid-template-columns:1fr}.mast-inner{min-height:4rem}}
+</style>
+</head><body>
+<header class="mast"><div class="wrap mast-inner"><a class="wordmark" href="#hero-title" aria-label="JML Skills Hub home"><span>JML</span>Skills Hub</a><span class="private">Public index · Private downloads</span></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+  <p class="eyebrow">WORKFLOW LIBRARY</p>
+  <h1 id="hero-title">Skills for the work you do.</h1>
+  <p class="intro">Find the right workflow for researching, creating, or teaching. Browse four workflows here. The encrypted archive and copy-ready prompts stay in a private GitHub repository.</p>
+  <div class="hero-actions"><a class="download" href="https://github.com/biocool/jml-skills/blob/main/archives/JML-Skills-v2.zip?raw=true">Download via GitHub</a><span>4 skills · Version 2 · AES-256</span></div>
+</section>
+<section class="catalog" aria-labelledby="lib-title">
+  <div class="section-head"><div><p class="eyebrow">FIND A WORKFLOW</p><h2 id="lib-title">Browse by task</h2></div><label class="search">Search skills <input id="search" type="search" placeholder="e.g. LinkedIn or video" autocomplete="off"></label></div>
+  <div class="filters" aria-label="Filter skills by task">
+    <button class="filter" type="button" data-category="all" aria-pressed="true">All skills</button>
+    <button class="filter" type="button" data-category="discover" aria-pressed="false">Research &amp; discovery</button>
+    <button class="filter" type="button" data-category="produce" aria-pressed="false">Post production</button>
+    <button class="filter" type="button" data-category="teach" aria-pressed="false">Teaching &amp; video</button>
+  </div>
+  <p id="match-count" class="count" aria-live="polite">4 skills</p>
+  <div class="cards">
+    <article data-category="discover" data-terms="viral trends LinkedIn research measurement">
+      <p class="tag">RESEARCH &amp; DISCOVERY</p><h3>LinkedIn Trend Discovery</h3><p><strong>Use it when:</strong> you need to tell an unusually strong niche post from a broad trend gaining momentum.</p><p class="card-example">Example: Compare a post with the author's baseline, or look for independent signals across communities.</p>
+    </article>
+    <article data-category="produce" data-terms="LinkedIn trend post content writing research carousel production">
+      <p class="tag">POST PRODUCTION</p><h3>LinkedIn Post Production</h3><p><strong>Use it when:</strong> a topic is already chosen and you need a clear headline, evidence-led caption, or visual brief.</p><p class="card-example">Example: Turn a test-queue bottleneck into a practical post without confusing job volume with wait time.</p>
+    </article>
+    <article data-category="produce" data-terms="LinkedIn post film tv Friends Zootopia meme graphic comics design branding footer">
+      <p class="tag">POST PRODUCTION</p><h3>Film &amp; TV Picture Comics</h3><p><strong>Use it when:</strong> a recognizable scene makes a workplace tension clearer than a standard carousel.</p><p class="card-example">Example: Build a short comic with role labels, original dialogue, a visual punch line, and Jay's footer.</p>
+    </article>
+    <article data-category="teach" data-terms="atlas education video demo AI narration diagram presenter html mute">
+      <p class="tag">TEACHING &amp; VIDEO</p><h3>AI Learning Atlas Videos</h3><p><strong>Use it when:</strong> you want to turn a timeline card into a narrated lesson with a worked example.</p><p class="card-example">Example: Start with a whole network, zoom into the mechanism, and keep narration optional in presenter HTML.</p>
+    </article>
+  </div>
+  <p id="empty" hidden>No matching skills. Try a different category or search term.</p>
+</section>
+<section class="opening" aria-labelledby="open-title"><h2 id="open-title">Open the archive</h2><p>Sign in to GitHub with access to the private repository, download the ZIP, and open it with an extractor that supports AES-encrypted ZIP files. Enter the archive password when prompted. The archive password is separate from your GitHub sign-in.</p><p>Inside: four <code>SKILL.md</code> files, a quick start guide, and <code>COPY-READY-PROMPTS.md</code>.</p></section>
+</main>
+<footer><div class="wrap">JML Skills Hub <span>Public index · Private archive</span></div></footer>
+<script>'use strict';
+const input=document.querySelector('#search'), filters=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.cards article')];
+let category='all';
+function render(){
+ const match=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ let n=0;
+ cards.forEach(card=>{
+   const text=(card.textContent+' '+card.dataset.terms).toLowerCase();
+   const shown=(category==='all'||category===card.dataset.category)&&match.every(term=>text.includes(term));
+   card.hidden=!shown;
+   if(shown)n++;
+ });
+ document.querySelector('#match-count').textContent=n===1?'1 skill':n+' skills';
+ document.querySelector('#empty').hidden=n!==0;
+}
+input.addEventListener('input',render);
+filters.forEach(f=>f.addEventListener('click',()=>{category=f.dataset.category; filters.forEach(b=>b.setAttribute('aria-pressed',String(b===f)));render()}));
+render();
+</script></body></html>

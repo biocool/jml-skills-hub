@@ -1,45 +1,21 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A public index of editorial and teaching workflows with a private archive."><meta name="robots" content="noindex,nofollow">
-<title>JML Skills Hub</title><style>:root{--ink:#1a0030;--purple:#3b0764;--lime:#b8e000;--surface:#fff;--sub:#554d5c;--line:#ddd4e2;--soft:#f7f3fa}*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;font:1rem/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
-.wrap{max-width:1140px;width:calc(100% - 4rem);margin:auto}
-.mast{border-bottom:1px solid var(--line)}
-.mast-inner{min-height:5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.wordmark{font-weight:760;display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink);font-size:1.2rem}
-.wordmark span{font-weight:850;color:var(--lime);background:var(--ink);border-radius:.65rem;padding:.28rem .55rem}
-.private{font-size:.88rem;border:1px solid #cfc2da;padding:.25rem .8rem;border-radius:2rem;font-weight:680}
-.hero{position:relative;isolation:isolate;overflow:hidden;margin:2rem 0 3.3rem;padding:clamp(1.55rem,5.4vw,4rem);border-radius:1.5rem;background:linear-gradient(116deg,#1a0030 25%,#3b0764 100%);color:#fff}
-.hero::after{content:"";position:absolute;z-index:-1;width:36rem;height:36rem;inset:-14rem -12rem auto auto;border:1px solid #b8e05e65;border-radius:100%;box-shadow:0 0 0 28px #b8e05e12,0 0 0 56px #b8e05e12,0 0 0 84px #b8e05e12}
-.eyebrow{font-size:.875rem;letter-spacing:.125em;font-weight:760;color:var(--purple);margin:0 0 .5rem}.hero .eyebrow{color:#d5f164}
-h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.07;letter-spacing:-.035em;margin:.3rem 0 .75rem}
-h1{font-size:clamp(2.4rem,7vw,5.25rem);text-wrap:balance}h2{font-size:clamp(1.8rem,5.2vw,2.65rem)}
-.intro{max-width:54ch;font-size:1.12rem;color:#f5eafa;margin:.8rem 0 1.7rem}
-.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1rem;font-size:.9rem}
-.download{font-weight:760;color:#1a0030;background:var(--lime);text-decoration:none;border-radius:.56rem;padding:.74rem 1.12rem;min-height:44px}
-.download:hover{background:#d0f228}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:1.2rem}
-.search{display:grid;gap:.22rem;font-size:.875rem;font-weight:680;min-width:min(100%,19rem)}
-.search input{font:inherit;font-size:1rem;padding:.6rem .75rem;border-radius:.5rem;border:1px solid #b4a4bc;color:var(--ink);background:#fff}
-.filters{display:flex;flex-wrap:wrap;gap:.52rem;margin-top:1.35rem}
-.filter{font:inherit;font-size:.9rem;padding:.43rem .8rem;border:1px solid #cfc1d7;border-radius:2rem;color:var(--ink);background:#fff;cursor:pointer;min-height:44px}
-.filter[aria-pressed=true]{background:var(--purple);color:#fff;border-color:var(--purple)}
-.count{color:var(--sub);font-size:.9rem;margin:1rem 0 .65rem}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-article{background:var(--soft);border:1px solid var(--line);border-radius:.85rem;padding:1.45rem}
-.tag{font-size:.875rem;color:var(--purple);letter-spacing:.05em;font-weight:800;margin:0 0 .4rem}
-h3{font-size:1.32rem;margin:0;color:var(--ink);line-height:1.25}
-article p:not(.tag){margin:.7rem 0 0}
-.card-example{font-size:.94rem;color:var(--sub);border-top:1px solid var(--line);padding-top:.7rem}
-.opening{margin:3rem 0 3.3rem;padding:1.5rem 1.75rem;border-left:5px solid var(--lime);background:var(--soft);border-radius:0 .85rem .85rem 0}
-.opening h2{font-size:1.65rem}
-.opening p{margin:.65rem 0 0}
-footer{border-top:1px solid var(--line);padding:1.4rem 0;font-size:.9rem;color:var(--sub)}
-footer div{display:flex;justify-content:space-between;gap:.7rem}
-:focus-visible{outline:3px solid #a332d7;outline-offset:3px}.hero :focus-visible{outline-color:#fff}
-@media(max-width:670px){.wrap{width:calc(100% - 1.8rem)}.hero{margin-top:1rem;margin-bottom:2.2rem}.section-head{display:grid}.cards{grid-template-columns:1fr}.mast-inner{min-height:4rem}}
+<title>JML Skills Hub</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500;600&display=swap"><style>:root{--jml-purple:#4C0099;--jml-lime:#B1EB1E;--jml-ink:#1A1A1A;--jml-paper:#FFFFFF;--jml-mist:#F7F5FA;--jml-font-display:"DM Serif Display",Georgia,serif;--jml-font-body:"DM Sans",Arial,sans-serif;--jml-font-mono:"JetBrains Mono","Courier New",monospace;--line:#DED8E5;--muted:#534B5B}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--jml-paper);color:var(--jml-ink);font:1rem/1.65 var(--jml-font-body)}.wrap{max-width:1080px;width:calc(100% - 4rem);margin:auto}
+.mast{background:var(--jml-purple);color:var(--jml-paper)}.mast-inner{min-height:4.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.wordmark{display:inline-flex;align-items:center;gap:.9rem;text-decoration:none;color:var(--jml-paper);font:400 1.7rem/1.15 var(--jml-font-display)}.wordmark img{display:block;width:26px;flex:none}.private{font:500 .78rem/1.5 var(--jml-font-mono);max-width:20ch;text-align:right;color:var(--jml-paper)}.hero{margin:2rem 0 3.1rem;padding:clamp(1.4rem,4.6vw,3rem);background:var(--jml-mist);border-top:4px solid var(--jml-purple)}.eyebrow{margin:0 0 .55rem;color:var(--jml-purple);font:600 .85rem/1.55 var(--jml-font-mono);letter-spacing:.055em}
+h1,h2,h3{font-weight:400;color:var(--jml-purple);font-family:var(--jml-font-display);line-height:1.09;margin:.3rem 0 .8rem}h1{font-size:clamp(2.45rem,6.2vw,4.45rem);max-width:15ch;text-wrap:balance}h2{font-size:clamp(1.9rem,4vw,2.65rem)}h3{font-size:1.55rem;margin-bottom:.45rem}.intro{max-width:58ch;color:var(--muted);font-size:1.125rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1rem}.hero-actions span,.count{font:.85rem/1.5 var(--jml-font-mono);color:var(--muted)}
+.download{display:inline-flex;align-items:center;min-height:44px;padding:.6rem 1rem;border-radius:.33rem;background:var(--jml-lime);color:var(--jml-purple);text-decoration:none;font-weight:750}.download:hover{outline:2px solid var(--jml-purple);outline-offset:2px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:1.2rem}.search{display:grid;gap:.25rem;font-size:.9rem;font-weight:650;min-width:min(100%,19rem)}.search input{min-height:44px;font:inherit;font-size:1rem;border:1px solid #787878;border-radius:.33rem;padding:.53rem .7rem;background:var(--jml-paper);color:var(--jml-ink)}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}.filter{font:inherit;font-size:.9rem;padding:.37rem .78rem;border:1px solid #787878;border-radius:.33rem;color:var(--jml-purple);background:var(--jml-paper);cursor:pointer;min-height:44px}.filter[aria-pressed=true]{background:var(--jml-purple);color:var(--jml-paper);border-color:var(--jml-purple)}
+.count{margin:1rem 0 .55rem}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem 1.6rem}article{border-top:1px solid var(--line);padding:1.2rem 0 1.15rem}.tag{color:var(--jml-purple);font:600 .8rem/1.5 var(--jml-font-mono);letter-spacing:.04em;margin:0 0 .55rem}article p:not(.tag){margin:.63rem 0 0}.card-example{color:var(--muted);font-size:.95rem}
+.opening{margin:2rem 0 3rem;padding:1.3rem 1.5rem;background:var(--jml-mist);border-left:4px solid var(--jml-purple)}.opening h2{font-size:1.9rem}.opening p{margin:.6rem 0 0}code{font-family:var(--jml-font-mono);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);font-size:.9rem;color:var(--muted);padding:1.3rem 0}footer .wrap{display:flex;justify-content:space-between;gap:.75rem}
+:focus-visible{outline:3px solid var(--jml-purple);outline-offset:3px}.mast :focus-visible{outline-color:var(--jml-paper)}
+@media(max-width:670px){.wrap{width:calc(100% - 1.7rem)}.hero{margin-top:1rem;margin-bottom:2.2rem}.section-head{display:grid}.cards{grid-template-columns:1fr}.mast-inner{min-height:4.3rem}.wordmark{font-size:1.35rem}.wordmark img{width:22px}.private{font-size:.67rem}}
 </style>
 </head><body>
-<header class="mast"><div class="wrap mast-inner"><a class="wordmark" href="#hero-title" aria-label="JML Skills Hub home"><span>JML</span>Skills Hub</a><span class="private">Public index · Private downloads</span></div></header>
+<header class="mast"><div class="wrap mast-inner"><a class="wordmark" href="#hero-title" aria-label="JML Skills Hub home"><img src="assets/JML-Logo-J-Light.svg" alt="Jay Marketing Lab"><span>Skills Hub</span></a><span class="private">Public index · Private downloads</span></div></header>
 <main class="wrap">
 <section class="hero" aria-labelledby="hero-title">
   <p class="eyebrow">WORKFLOW LIBRARY</p>
